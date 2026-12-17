@@ -66,7 +66,7 @@ GridSentinel models an illustrative six-bus network and makes these interactions
  
 ```bash
 git clone https://github.com/strayjet/GridSentinel.git
-cd GridSentinel/gridsentinel_submission
+cd GridSentinel
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
