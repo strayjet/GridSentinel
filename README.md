@@ -104,6 +104,6 @@ Where several optimal corrections exist, the solver returns one of them.
 
 Built on the open-source Python, NumPy, SciPy, NetworkX, pandas, Plotly, Streamlit and pytest projects. Developed with assistance from Claude, an AI model by Anthropic, for design, code and documentation.
 
-_Team members: Faaiz._
+_Team members: Faaiz_
 =======
 
