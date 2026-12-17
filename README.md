@@ -7,8 +7,6 @@
 
 GridSentinel is an interactive power-grid simulation platform that demonstrates how transmission outages and changing demand affect network operation. It combines DC power-flow analysis, N-1 contingency screening, overload detection, and corrective-action optimisation in one explainable dashboard.
 
-> **Disclaimer:** GridSentinel is a research and educational simulation using illustrative data. It is not an operational power-grid protection, control, or planning system. Its results must not be used to make decisions about real electrical networks.
-
 ---
 
 ## 1. Problem Statement
