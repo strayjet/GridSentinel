@@ -171,8 +171,5 @@ GridSentinel is an educational and demonstrative simulation.
 ## Acknowledgments
  
 Built with NumPy, SciPy, NetworkX, pandas, Plotly, Streamlit and pytest.
- 
-Developed with assistance from Claude, an AI model by Anthropic, for design exploration, code development and documentation. The implementation and behaviour were reviewed and tested as part of the project workflow.
- 
 **Team:** Faaiz
  
